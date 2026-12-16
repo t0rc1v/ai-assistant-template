@@ -3,7 +3,7 @@ import { esbuildPlugin } from "@trigger.dev/build/extensions";
 import { sentryEsbuildPlugin } from "@sentry/esbuild-plugin";
 
 export default defineConfig({
-  project: "proj_gkofiikwjjdvsmldidnm",
+  project: "proj_jvabspvrxoemofjssgpr",
   dirs: ["./src/trigger"],
   maxDuration: 300,
   build: {

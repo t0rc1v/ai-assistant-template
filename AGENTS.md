@@ -51,7 +51,7 @@ when `SENTRY_ENVIRONMENT=production`, otherwise use
 ## Background tasks (Trigger.dev)
 
 Background tasks live in `src/trigger/` and are configured by `trigger.config.ts`
-(project `proj_gkofiikwjjdvsmldidnm`, `dirs: ["./src/trigger"]`, `maxDuration: 300`).
+(project `proj_jvabspvrxoemofjssgpr`, `dirs: ["./src/trigger"]`, `maxDuration: 300`).
 The CLI is not a project dependency, so run it from the project root:
 
 - `npx trigger.dev@latest login` — authenticate once (opens a browser).

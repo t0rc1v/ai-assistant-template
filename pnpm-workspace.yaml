@@ -3,3 +3,7 @@ onlyBuiltDependencies:
 allowBuilds:
   esbuild: true
   protobufjs: false
+minimumReleaseAgeExclude:
+  - '@trigger.dev/build@4.9.9'
+  - '@trigger.dev/core@4.9.9'
+  - '@trigger.dev/sdk@4.9.9'
