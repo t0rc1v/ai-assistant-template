@@ -244,7 +244,7 @@ test('builds the Pro upgrade reply with the hosted billing link', () => {
   const text = buildTelegramUpgradeMessage(BILLING_URL)
 
   assert.match(text, /Pro plan/)
-  assert.match(text, /\$20\/month/)
+  assert.match(text, /\$9\/month/)
   assert.ok(text.includes(BILLING_URL))
 })
 
