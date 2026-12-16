@@ -25,7 +25,7 @@ app.use(
 
 app.get('/', (c) => {
   return c.json({
-    service: 'ai-assistant',
+    service: 'ai-assistant-template',
     status: 'ok',
     version: '0.1.0',
     endpoints: {

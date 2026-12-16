@@ -113,7 +113,7 @@ export const api = new Hono()
 api.get('/health', (c) =>
   c.json({
     status: 'ok',
-    service: 'ai-assistant',
+    service: 'ai-assistant-template',
     version: '0.1.0',
     uptimeSeconds: Math.round(process.uptime()),
   })

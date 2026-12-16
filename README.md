@@ -1,4 +1,4 @@
-# ai-assistant
+# ai-assistant-template
 
 A [Hono](https://hono.dev) app on Node.js and a Trigger.dev Telegram chat agent.
 The bot answers through the [AI SDK](https://ai-sdk.dev) and

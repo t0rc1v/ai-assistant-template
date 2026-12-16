@@ -1,5 +1,5 @@
 {
-  "name": "ai-assistant",
+  "name": "ai-assistant-template",
   "type": "module",
   "packageManager": "pnpm@11.24.0",
   "scripts": {

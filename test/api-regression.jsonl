@@ -1,5 +1,5 @@
-{"path":"/","expect":{"status":200,"body":{"service":"ai-assistant","status":"ok"}}}
-{"path":"/api/health","expect":{"status":200,"body":{"status":"ok","service":"ai-assistant"}}}
+{"path":"/","expect":{"status":200,"body":{"service":"ai-assistant-template","status":"ok"}}}
+{"path":"/api/health","expect":{"status":200,"body":{"status":"ok","service":"ai-assistant-template"}}}
 {"path":"/api/models","expect":{"status":200}}
 {"path":"/api/conversations","expect":{"status":200,"body":{"total":0}}}
 {"path":"/api/conversations?limit=abc","expect":{"status":400,"body":{"error":"Validation failed"}}}
